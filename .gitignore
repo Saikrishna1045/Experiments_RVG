@@ -4,3 +4,5 @@ uv.lock
 fvenv/
 *.dll
 *.exe
+
+uv.lock
